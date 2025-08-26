@@ -1,0 +1,1 @@
+# criticalducky.github.io
